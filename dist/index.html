@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="An interactive preview of Athar Lens, a bilingual artifact evidence explorer."><title>Athar Lens — Grand Gallery</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script><script type="module" src="gallery-search.mjs"></script><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="atlas.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script><script src="atlas.js" type="module"></script></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header><div class="mast"><a href="./" class="brand"><span class="mark">أ</span> Athar Lens</a><nav class="atlas-nav" aria-label="Main navigation"><a href="#photo-lab">Artifact explorer</a><a href="#collection">Collection</a><a href="#map-section">Heritage map</a><a href="#planner">Plan a visit</a></nav></div></header>
+<main id="main-content">
+<section class="intro" id="gallery" aria-labelledby="gallery-title">
+<div><p class="eyebrow">EGYPTIAN COLLECTIONS</p><h1 id="gallery-title">The Grand Gallery</h1><p>Look closely at an object, trace where it was found, and discover the places that tell its story.</p><div class="hero-actions"><a class="upload" href="#photo-lab">Explore the display</a><a class="hero-link" href="#map-section">Explore the map</a></div></div>
+<div class="hero-facets" aria-hidden="true"><span></span><span></span><span></span></div>
+</section>
+<section class="gallery-section" id="photo-lab" aria-labelledby="photo-title"><div class="section-head gallery-head"><div><h2 id="photo-title">Artifact explorer</h2><p>Select an object in the display or upload a photo to search the sample catalog.</p></div><button class="upload" id="upload">Upload photo</button><input id="file" type="file" accept="image/*" hidden></div>
+<div class="workspace">
+<section class="canvas" aria-label="Artifact scene">
+<div class="bar"><div class="tabs" aria-label="Sample layout"><button data-mode="display" aria-pressed="true">Display</button><button data-mode="catalog" aria-pressed="false">Catalog</button><button data-mode="legend" aria-pressed="false">Numbered panel</button></div></div>
+<div id="scene" class="scene display"><img src="vitrine.jpg" id="photo" alt="Illustrated display with a blue hippopotamus on the left and a standing figurine on the right"><div id="regions"><button class="region first" data-id="0" aria-label="Select hippopotamus" aria-pressed="true"><span>01</span></button><button class="region second" data-id="1" aria-label="Select shabti" aria-pressed="false"><span>02</span></button></div><div id="labels"></div><span id="pin" hidden></span></div>
+<div class="caption"><span id="sceneName">Sample display · Illustrated scene</span><span id="instruction">Select an outlined object</span></div>
+</section>
+<section class="evidence" aria-label="Artifact evidence">
+<div class="ehead"><span class="eyebrow">CATALOG EVIDENCE</span><span id="accession" class="accession"></span></div>
+<div id="result" aria-live="polite"></div>
+<form id="queryForm"><label for="query">Search the bilingual catalog</label><div class="retrieval-options"><label for="variant">Retrieval method</label><select id="variant"><option value="multimodal">Text + selected region</option><option value="multilingual">Multilingual aliases</option><option value="evidence">Catalog text</option><option value="titles">Titles only</option></select></div><div class="search"><input id="query" dir="auto" placeholder="e.g. فرس النهر أو shabti" maxlength="150"><button>Search</button></div><div class="examples"><button type="button" data-query="فرس النهر الأزرق">فرس النهر الأزرق</button><button type="button" data-query="faience shabti">faience shabti</button></div><p id="feedback" role="status"></p><div id="retrieval-answer" aria-live="polite" hidden></div></form>
+</section>
+</div>
+</section>
+<section class="atlas-section" id="collection" aria-labelledby="collection-title">
+<div class="section-head"><div><p class="eyebrow">OBJECT ATLAS</p><h2 id="collection-title">The collection</h2></div><label class="atlas-search">Search in Arabic or English<input id="atlas-query" dir="auto" placeholder="Shabti, faience, سقارة"></label></div>
+<div class="atlas-pills" id="atlas-timeline" aria-label="Artifact timeline"><button data-period="all" aria-pressed="true">All periods</button><button data-period="middle" aria-pressed="false">Middle Kingdom · ca. 1961–1878 BCE</button><button data-period="new" aria-pressed="false">New Kingdom · ca. 1300–1080 BCE</button></div>
+<div id="artifact-cards" class="atlas-cards" aria-live="polite"></div>
+<details class="atlas-panel" id="saved-collection"><summary>Saved artifacts <span id="saved-count"></span></summary><div id="saved-artifacts"></div></details>
+</section>
+
+<section class="atlas-section" id="map-section" aria-labelledby="map-title">
+<div class="section-head"><div><p class="eyebrow">PLACES &amp; PROVENANCE</p><h2 id="map-title" tabindex="-1">The heritage map</h2></div><p>Select a place to see its guide or trace an object from its findspot to its holding museum.</p></div>
+<div class="atlas-controls" id="atlas-controls">
+<label>Map layer<select id="atlas-layer"><option value="all">All places</option><option value="museum">Museums</option><option value="site">Archaeological sites</option><option value="journey">Artifact journeys</option></select></label>
+<label>Region<select id="atlas-region"><option value="all">All regions</option><option value="cairo">Greater Cairo</option><option value="middle">Middle Egypt</option><option value="abroad">Outside Egypt</option></select></label>
+<label>Artifact period<select id="atlas-period"><option value="all">All periods</option><option value="middle">Middle Kingdom</option><option value="new">New Kingdom</option></select></label>
+<label>Object type<select id="atlas-type"><option value="all">All objects</option><option value="animal">Animal figurine</option><option value="shabti">Shabti</option></select></label>
+</div>
+<div class="map-grid"><div class="map-frame"><div id="heritage-map" aria-label="Interactive heritage map"></div><div class="map-key"><span>● Museum</span><span>● Site</span><span>┄ Artifact connection</span></div></div><aside class="atlas-panel"><div id="atlas-place" aria-live="polite"></div><div id="place-list" aria-label="Places on the map"></div></aside></div>
+</section>
+<section class="atlas-section" id="planner" aria-labelledby="planner-title">
+<div class="section-head"><div><p class="eyebrow">GREATER CAIRO</p><h2 id="planner-title" tabindex="-1">Plan a visit</h2></div><p>Choose a trail, edit the stops, then open directions and check visitor information with each venue.</p></div>
+<div class="planner-grid"><div class="atlas-panel"><h3>Choose a starting trail</h3><div class="atlas-pills"><button type="button" data-trail="pyramids">Pyramids &amp; collections</button><button type="button" data-trail="cairo">Cairo museums</button></div><form id="planner-form"><label>Choose a stop<select id="planner-place"></select></label><button class="atlas-primary">Add stop</button></form></div><div class="atlas-panel"><h3>Your itinerary</h3><div id="planner-stops" aria-live="polite"></div><div class="atlas-pills" id="planner-actions"></div><p id="planner-status" role="status"></p></div></div>
+</section>
+<dialog id="atlas-dialog" aria-labelledby="dialog-title"><form method="dialog"><button class="atlas-button">Close</button></form><div id="atlas-dialog-content"></div></dialog>
+<details class="evaluation" aria-labelledby="experiment-heading">
+<summary><h2 id="experiment-heading">Retrieval experiments</h2></summary>
+<p>Two catalog objects and 16 smoke-test cases. Photo tests use shifted or relit crops of the same illustrated display. Arabic summaries are translations of catalog evidence.</p>
+<table><thead><tr><th scope="col">Method</th><th scope="col">Correct / cases</th></tr></thead><tbody id="scores"></tbody></table>
+<p><a href="results.json">View case-level results</a></p>
+</details>
+<footer>Uploaded photos stay in your browser. Image matching compares your selected crop against two illustrated references.</footer>
+</main></body></html>

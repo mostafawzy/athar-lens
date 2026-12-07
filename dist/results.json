@@ -1,0 +1,542 @@
+[
+  {
+    "variant": "titles",
+    "correct": 5,
+    "total": 16,
+    "cases": [
+      {
+        "style": "English",
+        "query": "Hippopotamus",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "from Meir",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "burial servant",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "saqqara",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "MSA",
+        "query": "فرس النهر",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "MSA",
+        "query": "من منطقة سقارة",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Egyptian Arabic",
+        "query": "الحيوان الازرق",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Egyptian Arabic",
+        "query": "التمثال اللي واقف",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "فين William",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ standing figure",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ faience دي",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ faience ده",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Photo only",
+        "query": "",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Photo only",
+        "query": "",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Unknown",
+        "query": "gold pyramid",
+        "expected": "",
+        "actual": "",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Unknown",
+        "query": "faience",
+        "expected": "",
+        "actual": "",
+        "correct": true,
+        "hasImage": false
+      }
+    ]
+  },
+  {
+    "variant": "evidence",
+    "correct": 8,
+    "total": 16,
+    "cases": [
+      {
+        "style": "English",
+        "query": "Hippopotamus",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "from Meir",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "burial servant",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "saqqara",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "MSA",
+        "query": "فرس النهر",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "MSA",
+        "query": "من منطقة سقارة",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Egyptian Arabic",
+        "query": "الحيوان الازرق",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Egyptian Arabic",
+        "query": "التمثال اللي واقف",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "فين William",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ standing figure",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ faience دي",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ faience ده",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Photo only",
+        "query": "",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Photo only",
+        "query": "",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Unknown",
+        "query": "gold pyramid",
+        "expected": "",
+        "actual": "",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Unknown",
+        "query": "faience",
+        "expected": "",
+        "actual": "",
+        "correct": true,
+        "hasImage": false
+      }
+    ]
+  },
+  {
+    "variant": "multilingual",
+    "correct": 11,
+    "total": 16,
+    "cases": [
+      {
+        "style": "English",
+        "query": "Hippopotamus",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "from Meir",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "burial servant",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "saqqara",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "MSA",
+        "query": "فرس النهر",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "MSA",
+        "query": "من منطقة سقارة",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Egyptian Arabic",
+        "query": "الحيوان الازرق",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Egyptian Arabic",
+        "query": "التمثال اللي واقف",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "فين William",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ standing figure",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ faience دي",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ faience ده",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Photo only",
+        "query": "",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Photo only",
+        "query": "",
+        "expected": "shabti",
+        "actual": "",
+        "correct": false,
+        "hasImage": true
+      },
+      {
+        "style": "Unknown",
+        "query": "gold pyramid",
+        "expected": "",
+        "actual": "",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Unknown",
+        "query": "faience",
+        "expected": "",
+        "actual": "",
+        "correct": true,
+        "hasImage": false
+      }
+    ]
+  },
+  {
+    "variant": "multimodal",
+    "correct": 15,
+    "total": 16,
+    "cases": [
+      {
+        "style": "English",
+        "query": "Hippopotamus",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "from Meir",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "burial servant",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "English",
+        "query": "saqqara",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "MSA",
+        "query": "فرس النهر",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "MSA",
+        "query": "من منطقة سقارة",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Egyptian Arabic",
+        "query": "الحيوان الازرق",
+        "expected": "hippo",
+        "actual": "",
+        "correct": false,
+        "hasImage": false
+      },
+      {
+        "style": "Egyptian Arabic",
+        "query": "التمثال اللي واقف",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "فين William",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ standing figure",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ faience دي",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": true
+      },
+      {
+        "style": "Code-switching",
+        "query": "الـ faience ده",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": true
+      },
+      {
+        "style": "Photo only",
+        "query": "",
+        "expected": "hippo",
+        "actual": "hippo",
+        "correct": true,
+        "hasImage": true
+      },
+      {
+        "style": "Photo only",
+        "query": "",
+        "expected": "shabti",
+        "actual": "shabti",
+        "correct": true,
+        "hasImage": true
+      },
+      {
+        "style": "Unknown",
+        "query": "gold pyramid",
+        "expected": "",
+        "actual": "",
+        "correct": true,
+        "hasImage": false
+      },
+      {
+        "style": "Unknown",
+        "query": "faience",
+        "expected": "",
+        "actual": "",
+        "correct": true,
+        "hasImage": false
+      }
+    ]
+  }
+]
