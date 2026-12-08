@@ -1,0 +1,11 @@
+# Candidate sources; enable only after access and rights review.
+sources:
+  met:
+    enabled: false
+    method: api
+  wikidata:
+    enabled: false
+    method: sparql
+  egyptian_antiquities:
+    enabled: false
+    method: web
